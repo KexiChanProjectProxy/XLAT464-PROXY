@@ -1,0 +1,29 @@
+# Binaries
+/xlat-proxy
+/xlat-proxy.bak.*
+*.exe
+*.test
+
+# Go build cache / vendor
+/vendor/
+
+# Codegraph / agent state
+/.omo/
+/.codegraph
+
+# Local environment / secrets
+.env
+*.env
+*.key
+*.pem
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
